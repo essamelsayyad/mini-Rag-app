@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.env
+*.venv
+
+# Conda
+envs/
+*.conda
+*.ipynb_checkpoints
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Logs
+*.log
+
+# Mac / Linux / Windows temporary files
+.DS_Store
+Thumbs.db
+*.swp
+
+
